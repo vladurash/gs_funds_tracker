@@ -244,9 +244,9 @@ class FundCoordinator(DataUpdateCoordinator[Dict[str, Any]]):
             "operationName": "getFundsDetail",
             "variables": {
                 "fundDetailRequest": {
-                    "country": "ro",
-                    "language": "ro",
-                    "audience": "individual",
+                    "country": "lu",
+                    "language": "en",
+                    "audience": "advisors",
                     "pvNumber": self._entry[CONF_PV_NUMBER],
                     "shareClassId": self._entry[CONF_SHARE_CLASS_ID],
                 }
